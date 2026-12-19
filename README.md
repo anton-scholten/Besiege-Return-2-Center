@@ -1,8 +1,8 @@
 # Besiege Return 2 Center
 
-<img src="Return2Center/Resources/R2C.png" alt="thumbnail" width="200" align="right">
+<img src="Return2Center/Resources/R2C.png" alt="Besiege Return 2 Center mod logo" width="200" align="right">
 
-A steering hinge and a steering block that spring back to centre, in
+A steering hinge and a steering block that spring back to centre, a mod for
 [Besiege](https://store.steampowered.com/app/346010/Besiege/).
 
 The stock steering blocks stay where you left them. These come back to neutral
