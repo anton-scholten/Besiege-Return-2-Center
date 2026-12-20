@@ -13,6 +13,8 @@ They are the built-in hinge and steering block otherwise: same meshes, same
 limits, same rotation speed and tension sliders, and they snap onto the same
 grid.
 
+**[Subscribe on the Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1475552730)**
+
 <br clear="right">
 
 ## Install
